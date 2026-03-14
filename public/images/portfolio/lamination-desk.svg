@@ -1,0 +1,22 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="50" x2="730" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF8F7"/>
+      <stop offset="1" stop-color="#FFF1E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="url(#bg)"/>
+  <rect x="120" y="104" width="560" height="392" rx="34" fill="#13273B"/>
+  <rect x="154" y="140" width="492" height="96" rx="26" fill="#FFF8EF"/>
+  <rect x="186" y="172" width="156" height="20" rx="10" fill="#FF7C45"/>
+  <rect x="186" y="208" width="230" height="14" rx="7" fill="#B5BDC8"/>
+  <rect x="154" y="274" width="492" height="172" rx="30" fill="#EBF9F7"/>
+  <rect x="188" y="314" width="118" height="92" rx="20" fill="#FFF8EF"/>
+  <rect x="326" y="314" width="118" height="92" rx="20" fill="#FFF0D9"/>
+  <rect x="464" y="314" width="148" height="92" rx="20" fill="#13273B"/>
+  <rect x="496" y="342" width="82" height="16" rx="8" fill="#FF7C45"/>
+  <rect x="496" y="372" width="64" height="12" rx="6" fill="#A9B7C8"/>
+  <path d="M148 466H652" stroke="#C7D2DF" stroke-width="12" stroke-linecap="round"/>
+  <text x="208" y="368" fill="#13273B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">LAM</text>
+  <text x="350" y="368" fill="#B0723B" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">BIND</text>
+</svg>

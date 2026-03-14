@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" rx="36" fill="#F4F0E8" />
+  <circle cx="112" cy="92" r="86" fill="#E6DED0" />
+  <circle cx="1088" cy="542" r="96" fill="#E0E4EA" />
+  <rect x="742" y="112" width="320" height="320" rx="72" fill="#0D1622" />
+  <rect x="764" y="134" width="276" height="276" rx="58" stroke="#D2B276" stroke-opacity=".78" stroke-width="4" />
+  <path d="M963 156H990V183" stroke="#D2B276" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" />
+  <text
+    x="902"
+    y="264"
+    fill="#D2B276"
+    font-family="Georgia, Times New Roman, serif"
+    font-size="92"
+    font-weight="700"
+    letter-spacing="8"
+    text-anchor="middle"
+  >
+    APB
+  </text>
+  <path d="M804 302C827 287.8 860.4 280.6 902 280.6C943.6 280.6 977 287.8 1000 302" stroke="#E8DCC0" stroke-linecap="round" stroke-width="5.5" />
+  <path d="M820 326C840.8 313.8 868 307.2 902 307.2C936 307.2 963.2 313.8 984 326" stroke="#8D95A3" stroke-linecap="round" stroke-width="4.2" />
+  <text x="104" y="162" fill="#7C6A4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="6">
+    PRINTING AND BOOK SHOP
+  </text>
+  <text x="104" y="268" fill="#0D1622" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="700">
+    APB
+  </text>
+  <text x="104" y="314" fill="#6B7280" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="5">
+    ANUP PUSTAK BHANDAR
+  </text>
+  <text x="104" y="390" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" font-size="31">
+    Banner printing, exam paper printing, document typing,
+  </text>
+  <text x="104" y="432" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" font-size="31">
+    wedding card printing, photocopy, lamination and book shop services.
+  </text>
+  <text x="104" y="516" fill="#0D1622" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">
+    Gauriganga-9, Masuriya, Kailali
+  </text>
+  <text x="104" y="558" fill="#4B5563" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    +977 9848675229  |  animechy7@gmail.com
+  </text>
+</svg>

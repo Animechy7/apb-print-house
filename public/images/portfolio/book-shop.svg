@@ -1,0 +1,22 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="54" x2="724" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4E8"/>
+      <stop offset="1" stop-color="#EBF9F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="url(#bg)"/>
+  <rect x="116" y="108" width="568" height="388" rx="34" fill="#FFFFFF"/>
+  <rect x="150" y="146" width="500" height="68" rx="24" fill="#13273B"/>
+  <rect x="178" y="172" width="148" height="18" rx="9" fill="#FF7C45"/>
+  <rect x="150" y="252" width="500" height="206" rx="28" fill="#F4F7FA"/>
+  <rect x="178" y="286" width="102" height="142" rx="18" fill="#FF7C45"/>
+  <rect x="300" y="286" width="102" height="142" rx="18" fill="#13273B"/>
+  <rect x="422" y="286" width="102" height="142" rx="18" fill="#0AA7A0"/>
+  <rect x="544" y="286" width="78" height="142" rx="18" fill="#FFC16A"/>
+  <rect x="196" y="306" width="62" height="14" rx="7" fill="#FFF4E8"/>
+  <rect x="318" y="306" width="62" height="14" rx="7" fill="#FFF4E8"/>
+  <rect x="440" y="306" width="62" height="14" rx="7" fill="#FFF4E8"/>
+  <rect x="556" y="306" width="50" height="14" rx="7" fill="#FFF4E8"/>
+  <text x="208" y="194" fill="#FFF8EF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">APB COUNTER</text>
+</svg>

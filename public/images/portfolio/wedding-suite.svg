@@ -1,0 +1,21 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="58" x2="714" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7E9"/>
+      <stop offset="1" stop-color="#F4F2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="url(#bg)"/>
+  <rect x="150" y="130" width="274" height="340" rx="28" fill="#FFFDF8"/>
+  <rect x="376" y="162" width="266" height="276" rx="28" fill="#13273B"/>
+  <rect x="184" y="178" width="112" height="20" rx="10" fill="#FF7C45"/>
+  <rect x="184" y="220" width="196" height="16" rx="8" fill="#C38A63"/>
+  <rect x="184" y="250" width="156" height="14" rx="7" fill="#D9BA9C"/>
+  <rect x="184" y="304" width="208" height="108" rx="22" fill="#FFF0D9"/>
+  <path d="M472 214C492 182 540 182 560 214C580 182 628 182 648 214C648 278 560 336 560 336C560 336 472 278 472 214Z" fill="#FFF0D9"/>
+  <rect x="442" y="366" width="138" height="18" rx="9" fill="#FFF8EF"/>
+  <rect x="442" y="398" width="96" height="14" rx="7" fill="#A6B3C2"/>
+  <circle cx="616" cy="370" r="16" fill="#0AA7A0"/>
+  <circle cx="650" cy="404" r="10" fill="#FFC16A"/>
+  <text x="202" y="348" fill="#B0723B" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">R &amp; S</text>
+</svg>
